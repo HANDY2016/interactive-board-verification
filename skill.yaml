@@ -1,0 +1,8 @@
+name: "interactive_board_verification"
+title: "Interactive Board Verification"
+description: "Build and verify clickable boards, dashboards and Spaces so every count, button and link visibly works, sections and recommendation queues sit where the user expects them, summary boards reconcile against every source, every change propagates to all mirrors in the same turn, and no update overwrites existing records with a partial dataset."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
